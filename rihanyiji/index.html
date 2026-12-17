@@ -1,0 +1,857 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日韩一级网站在线观看_日韩剧集高清在线播放_日韩影视资源在线观看</title>
+<meta name="description" content="日韩一级网站在线观看，聚合日韩剧集、电影与综艺高清在线播放资源，提供正版片库分类、更新资讯与观看指南，畅享日韩影视在线观看体验。">
+<meta name="keywords" content="日韩一级网站在线观看,日韩剧集高清在线播放,日韩影视资源在线观看,日韩影视">
+<meta name="theme-color" content="#1d3b6f">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1d3b6f;
+  --brand-2:#2f6bb3;
+  --accent:#e0574a;
+  --accent-soft:#fdeceb;
+  --ink:#16202e;
+  --ink-2:#3d4a5c;
+  --muted:#6b7a90;
+  --line:#dfe6ef;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,32,46,.08);
+  --shadow-hover:0 14px 38px rgba(22,32,46,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+.wrap{width:min(1180px,92%);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1.2rem;min-height:4.2rem;flex-wrap:wrap}
+.logo{
+  font-size:1.22rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--accent);display:inline-block}
+.nav{margin-left:auto}
+.nav ul{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav a{
+  display:block;padding:.55rem .82rem;border-radius:999px;
+  font-size:.94rem;color:var(--ink-2);font-weight:600;transition:.25s;
+}
+.nav a:hover{background:var(--accent-soft);color:var(--brand)}
+.nav a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;background:none;border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .7rem;cursor:pointer;color:var(--brand);
+  font-size:1rem;line-height:1;
+}
+.burger:hover{border-color:var(--brand-2)}
+.search-box{position:relative;flex:1 1 210px;max-width:280px}
+.search-box input{
+  width:100%;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:var(--bg);color:var(--ink);font-size:.9rem;transition:.25s;
+}
+.search-box input:focus{border-color:var(--brand-2);background:#fff;outline:none;box-shadow:0 0 0 3px rgba(47,107,179,.15)}
+.search-hint{
+  position:absolute;top:calc(100% + .4rem);left:0;right:0;background:#fff;
+  border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);
+  padding:.5rem;font-size:.85rem;color:var(--muted);display:none;z-index:60;
+}
+.search-hint.show{display:block}
+
+/* Hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,#12294d 0%,#1d3b6f 45%,#2f6bb3 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(224,87,74,.35),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;
+  gap:2.4rem;align-items:center;padding:4rem 0 4.4rem;
+}
+.hero h1{font-size:clamp(1.65rem,3.4vw,2.6rem);line-height:1.32;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd8d3}
+.hero p.lead{font-size:clamp(.95rem,1.4vw,1.06rem);color:#dbe6f6;margin:0 0 1.6rem;max-width:34rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:none;cursor:pointer;
+  padding:.78rem 1.5rem;border-radius:999px;font-size:.95rem;font-weight:700;
+  transition:.25s;font-family:inherit;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:#c8453a;transform:translateY(-2px);box-shadow:0 10px 24px rgba(224,87,74,.4)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.24);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:2rem;margin-top:2.1rem;flex-wrap:wrap}
+.hero-stats div{min-width:96px}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats span{font-size:.82rem;color:#c3d4ea}
+.hero-visual{
+  position:relative;border-radius:20px;overflow:hidden;
+  box-shadow:0 26px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18);
+}
+.hero-visual img{aspect-ratio:16/11;object-fit:cover;transition:transform .6s}
+.hero-visual:hover img{transform:scale(1.05)}
+.hero-badge{
+  position:absolute;left:1rem;bottom:1rem;background:rgba(10,20,36,.82);
+  color:#fff;padding:.45rem .9rem;border-radius:999px;font-size:.8rem;backdrop-filter:blur(6px);
+}
+
+/* Section base */
+section{padding:3.6rem 0}
+.section-head{margin-bottom:2rem}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.4rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.95rem);margin:0 0 .5rem;line-height:1.35}
+.section-head p{color:var(--muted);margin:0;max-width:44rem;font-size:.95rem}
+
+/* Filters */
+.filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.45rem 1.05rem;font-size:.87rem;font-weight:600;color:var(--ink-2);
+  cursor:pointer;transition:.22s;font-family:inherit;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+
+/* Cards grid */
+.grid{display:grid;gap:1.3rem;grid-template-columns:repeat(auto-fill,minmax(255px,1fr))}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .3s,box-shadow .3s,border-color .3s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#c7d6ea}
+.card-thumb{position:relative;overflow:hidden;background:#dde6f2}
+.card-thumb img{aspect-ratio:16/10;object-fit:cover;transition:transform .55s}
+.card:hover .card-thumb img{transform:scale(1.07)}
+.tag{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.94);
+  color:var(--brand);font-size:.72rem;font-weight:800;padding:.2rem .62rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.15rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card-body h3{font-size:1.03rem;margin:0;line-height:1.45}
+.card-body p{margin:0;font-size:.87rem;color:var(--muted);flex:1}
+.card-meta{display:flex;align-items:center;gap:.5rem;font-size:.8rem;color:var(--muted);margin-top:.2rem}
+.card-actions{display:flex;gap:.5rem;margin-top:.7rem}
+.mini-btn{
+  flex:1;border:1px solid var(--line);background:var(--bg);border-radius:9px;
+  padding:.42rem .5rem;font-size:.8rem;font-weight:700;color:var(--ink-2);
+  cursor:pointer;transition:.22s;font-family:inherit;display:inline-flex;
+  align-items:center;justify-content:center;gap:.3rem;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#fff}
+.mini-btn.liked{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.mini-btn.saved{background:#e7f1ff;border-color:var(--brand-2);color:var(--brand)}
+
+/* Two-column info */
+.split{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:start}
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.6rem 1.6rem 1.75rem;box-shadow:var(--shadow);
+}
+.panel h3{margin:.1rem 0 .8rem;font-size:1.15rem}
+.panel p{margin:0 0 .9rem;font-size:.93rem;color:var(--ink-2)}
+.panel p:last-child{margin-bottom:0}
+.check-list{list-style:none;padding:0;margin:1rem 0 0}
+.check-list li{
+  position:relative;padding-left:1.55rem;font-size:.92rem;color:var(--ink-2);margin-bottom:.55rem;
+}
+.check-list li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--accent);font-weight:900;
+}
+.side-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.side-img img{aspect-ratio:4/3;object-fit:cover}
+.side-caption{font-size:.82rem;color:var(--muted);margin-top:.7rem}
+
+/* Timeline */
+.timeline{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:.5rem}
+.timeline li{position:relative;padding:0 0 1.5rem 1.5rem}
+.timeline li::before{
+  content:"";position:absolute;left:-7px;top:.5rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand-2);border:2px solid #fff;box-shadow:0 0 0 2px var(--line);
+}
+.timeline time{display:block;font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:.5px}
+.timeline h4{margin:.25rem 0 .3rem;font-size:1rem}
+.timeline p{margin:0;font-size:.89rem;color:var(--muted)}
+
+/* FAQ */
+.faq-item{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.8rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;align-items:center;justify-content:space-between;gap:1rem;
+  font-family:inherit;transition:.22s;
+}
+.faq-q:hover{color:var(--brand-2)}
+.faq-q .icon{
+  flex:0 0 auto;width:1.5rem;height:1.5rem;border-radius:50%;background:var(--bg);
+  display:grid;place-items:center;font-size:.95rem;color:var(--brand-2);
+  transition:transform .28s,background .28s;
+}
+.faq-item.open .faq-q .icon{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .35s ease;
+  padding:0 1.2rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* CTA band */
+.cta{
+  background:linear-gradient(120deg,#1d3b6f,#2f6bb3);
+  color:#fff;border-radius:20px;padding:2.6rem 2rem;text-align:center;
+  box-shadow:0 18px 44px rgba(29,59,111,.28);
+}
+.cta h2{margin:0 0 .8rem;font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.cta p{color:#d8e5f7;margin:0 auto 1.5rem;max-width:40rem;font-size:.95rem}
+.cta .btn-ghost{border-color:rgba(255,255,255,.6)}
+
+/* Footer */
+footer{background:#0f1f38;color:#b9c8de;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;font-size:.95rem;margin:0 0 .9rem;letter-spacing:.5px}
+footer p{font-size:.88rem;color:#9fb2cb;margin:0 0 .8rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.5rem}
+footer a{font-size:.88rem;color:#9fb2cb;transition:.22s}
+footer a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.2rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7f93ae;
+}
+
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;
+  font-size:.88rem;font-weight:600;opacity:0;pointer-events:none;
+  transition:.3s;z-index:99;box-shadow:0 10px 26px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* Top button */
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2);transform:translateY(-3px)}
+
+/* Media Queries */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:3rem 0 3.4rem}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .nav{
+    flex-basis:100%;margin-left:0;max-height:0;overflow:hidden;
+    transition:max-height .35s ease;
+  }
+  .nav.open{max-height:420px}
+  .nav ul{flex-direction:column;padding:.5rem 0 1rem;gap:.15rem}
+  .nav a{padding:.65rem .9rem;border-radius:10px}
+  .search-box{flex:1 1 100%;max-width:100%;order:3;margin-bottom:.8rem}
+  section{padding:2.6rem 0}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:1rem}
+  .hero-stats{gap:1.4rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+}
+@media (max-width:480px){
+  .grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1;justify-content:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="日韩一级网站在线观看 首页"><span class="dot" aria-hidden="true"></span>日韩一级网站在线观看</a>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainnav">☰</button>
+    <nav class="nav" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#library">片库</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#news">更新资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <input type="search" id="search" placeholder="搜索剧名、地区、题材…" aria-label="搜索剧集与影片">
+      <div class="search-hint" id="searchHint" role="status"></div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <div>
+        <h1>日韩一级网站在线观看，畅享<em>高清日韩影视</em>与剧集在线播放</h1>
+        <p class="lead">从温情家庭剧到悬疑犯罪片，从青春校园到历史权谋，日韩一级网站在线观看为你整理完整片库。分类清晰、更新及时、播放流畅，让你在任意设备上都能获得稳定的日韩影视资源在线观看体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">进入片库</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3200+</b><span>收录剧集与影片</span></div>
+          <div><b>24h</b><span>新片更新响应</span></div>
+          <div><b>1080P</b><span>高清在线播放</span></div>
+          <div><b>4.8</b><span>用户综合评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="影院银幕与观众席，日韩一级网站在线观看提供高清影视播放体验">
+        <span class="hero-badge">本周热播 · 日韩剧集专区</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Library -->
+  <section id="library">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Online Library</span>
+        <h2>日韩剧集与影片在线观看片库</h2>
+        <p>按地区与题材筛选，快速找到你想看的日韩影视资源。点击标签即可过滤，使用卡片下方的按钮可以标记喜欢与收藏，状态会在本次浏览中保留。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="片库筛选">
+        <button class="chip on" data-filter="all">全部</button>
+        <button class="chip" data-filter="日剧">日剧</button>
+        <button class="chip" data-filter="韩剧">韩剧</button>
+        <button class="chip" data-filter="电影">日韩电影</button>
+        <button class="chip" data-filter="综艺">综艺</button>
+        <button class="chip" data-filter="动画">动画</button>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="韩剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=600&q=70" alt="雨夜都市霓虹街景，韩剧悬疑题材在线观看封面">
+            <span class="tag">韩剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《雾夜回声》</h3>
+            <p>以一桩旧案为线索，讲述刑警与记者在都市雨夜中追查真相。节奏紧凑，适合喜欢推理悬疑的观众在线观看。</p>
+            <div class="card-meta"><span>2026 · 全集</span><span>·</span><span>悬疑 / 犯罪</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" aria-label="喜欢 雾夜回声">♥ 喜欢 <span class="num">1286</span></button>
+              <button class="mini-btn save" aria-label="收藏 雾夜回声">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1524413840807-0c3cb6fa808d?auto=format&fit=crop&w=600&q=70" alt="樱花与日式街道，日剧治愈系剧集在线播放封面">
+            <span class="tag">日剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《四月樱花屋》</h3>
+            <p>一家老式照相馆串联起三代人的记忆，用日常细节讲述温柔治愈的家庭故事，是日剧爱好者不容错过的作品。</p>
+            <div class="card-meta"><span>2026 · 全12集</span><span>·</span><span>温情 / 家庭</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" aria-label="喜欢 四月樱花屋">♥ 喜欢 <span class="num">942</span></button>
+              <button class="mini-btn save" aria-label="收藏 四月樱花屋">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=600&q=70" alt="电影院座椅与银幕光影，日韩电影在线观看推荐封面">
+            <span class="tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>《海边的第七天》</h3>
+            <p>一场台风过后，素未谋面的两人在小镇相遇。影片以自然光拍摄，画面清爽，适合周末夜晚安静欣赏。</p>
+            <div class="card-meta"><span>2025 · 118分钟</span><span>·</span><span>剧情 / 爱情</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" aria-label="喜欢 海边的第七天">♥ 喜欢 <span class="num">1130</span></button>
+              <button class="mini-btn save" aria-label="收藏 海边的第七天">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="综艺">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=600&q=70" alt="舞台灯光与演播厅，日韩综艺在线观看节目封面">
+            <span class="tag">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>《周末漫游计划》</h3>
+            <p>四组嘉宾分头前往小城，通过任务赚取旅费并完成美食探店。轻松愉快的节奏，适合作为放松心情的在线背景节目。</p>
+            <div class="card-meta"><span>2026 · 更新中</span><span>·</span><span>真人秀 / 旅行</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" aria-label="喜欢 周末漫游计划">♥ 喜欢 <span class="num">706</span></button>
+              <button class="mini-btn save" aria-label="收藏 周末漫游计划">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="动画">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1578321272176-b7bbc0679853?auto=format&fit=crop&w=600&q=70" alt="夜色中的城市剪影，日韩动画作品在线观看封面">
+            <span class="tag">动画</span>
+          </div>
+          <div class="card-body">
+            <h3>《星轨下的少年》</h3>
+            <p>少年为寻找失踪的姐姐踏上旅程，沿途结识不同伙伴。手绘背景与细腻配乐，为日韩动画爱好者带来温暖观感。</p>
+            <div class="card-meta"><span>2025 · 剧场版</span><span>·</span><span>冒险 / 成长</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" aria-label="喜欢 星轨下的少年">♥ 喜欢 <span class="num">1524</span></button>
+              <button class="mini-btn save" aria-label="收藏 星轨下的少年">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="韩剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1493809842364-78817add7ffb?auto=format&fit=crop&w=600&q=70" alt="现代都市玻璃建筑与阳光，韩剧职场题材在线观看封面">
+            <span class="tag">韩剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《层层向上》</h3>
+            <p>围绕一家老牌企业的重组风波，勾勒职场人的选择与坚持。对话犀利、群像鲜活，是近期口碑较好的韩剧作品。</p>
+            <div class="card-meta"><span>2026 · 全16集</span><span>·</span><span>职场 / 剧情</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" aria-label="喜欢 层层向上">♥ 喜欢 <span class="num">889</span></button>
+              <button class="mini-btn save" aria-label="收藏 层层向上">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="日剧">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?auto=format&fit=crop&w=600&q=70" alt="日式木质建筑与庭院，日剧时代题材在线播放封面">
+            <span class="tag">日剧</span>
+          </div>
+          <div class="card-body">
+            <h3>《旧书街的四季》</h3>
+            <p>一间二手书店的经营者，在修复旧书的过程中认识了形形色色的客人。节奏舒缓，适合喜欢人文题材的观众在线观看。</p>
+            <div class="card-meta"><span>2025 · 全10集</span><span>·</span><span>人文 / 生活</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" aria-label="喜欢 旧书街的四季">♥ 喜欢 <span class="num">645</span></button>
+              <button class="mini-btn save" aria-label="收藏 旧书街的四季">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="电影">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=600&q=70" alt="放映机与胶片光影，日韩电影高清在线观看封面">
+            <span class="tag">电影</span>
+          </div>
+          <div class="card-body">
+            <h3>《无声的站台》</h3>
+            <p>末班车延误的一小时里，六位陌生人讲出各自的秘密。小成本、强剧本，是近年日韩影视中颇具口碑的现实题材作品。</p>
+            <div class="card-meta"><span>2025 · 104分钟</span><span>·</span><span>现实 / 群像</span></div>
+            <div class="card-actions">
+              <button class="mini-btn like" aria-label="喜欢 无声的站台">♥ 喜欢 <span class="num">1012</span></button>
+              <button class="mini-btn save" aria-label="收藏 无声的站台">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Value -->
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Watch Guide</span>
+        <h2>日韩一级网站在线观看的实用观看指南</h2>
+        <p>良好的观看体验来自清晰的分类、稳定的播放与合理的设备选择。以下内容整理了日常使用时最常见的几点建议。</p>
+      </div>
+
+      <div class="split">
+        <div class="panel">
+          <h3>选择适合自己的观看方式</h3>
+          <p>日韩一级网站在线观看的核心价值，在于把分散的日韩剧集、电影与综艺集中到一处。片库按地区与题材分层，剧荒时可以按标签快速定位，也可以直接从近期更新列表入手，第一时间看到刚刚上线的日韩影视资源在线观看内容。</p>
+          <p>对于追剧用户，建议优先关注连载专区并开启收藏，这样新一集上线时能够快速回到同一位置；对于偏好完整作品的观众，剧场版与电影专区的时长标注更加清晰，便于安排观看时间。</p>
+          <p>在移动设备上观看时，建议保持横屏并搭配耳机，以获得更稳定的画面比例和更完整的声场表现。桌面端则更适合连续观看，减少中途打断的频率。</p>
+          <ul class="check-list">
+            <li>使用片库筛选定位题材，减少无效浏览时间</li>
+            <li>将常看作品加入收藏，便于下次快速找回</li>
+            <li>留意更新资讯，掌握连载剧集的排播节奏</li>
+            <li>优先选择画质稳定的线路，保证播放体验流畅</li>
+          </ul>
+        </div>
+        <div>
+          <div class="side-img">
+            <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=800&q=70" alt="一人坐在沙发上观看屏幕，日韩影视资源在线观看的居家场景">
+          </div>
+          <p class="side-caption">在家用屏幕前安静欣赏一部好剧，是日韩影视在线观看最常见的打开方式。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- News timeline -->
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Updates</span>
+        <h2>近期更新资讯与排播动态</h2>
+        <p>片库每日进行内容整理，以下为本月值得关注的更新与专题，帮助你及时掌握日韩一级网站在线观看的最新动向。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12-02">12 月 2 日</time>
+          <h4>悬疑题材专题上线</h4>
+          <p>本月悬疑剧集集中更新，片库新增专题合集，涵盖都市推理、犯罪调查与家庭悬疑三类常见题材，便于一次性挑选。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-27">11 月 27 日</time>
+          <h4>日剧治愈单元扩容</h4>
+          <p>生活流与家庭温情类作品补充约三十部，新增按年代与集数排序的功能，方便按自身节奏安排观看。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-20">11 月 20 日</time>
+          <h4>剧场版专区更新</h4>
+          <p>动画剧场版与真人电影同步上新，补齐导演、主演与年份信息，搜索时可直接输入演员名进行定位。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">11 月 12 日</time>
+          <h4>播放线路优化说明</h4>
+          <p>针对稳定性和起播速度做了调整，弱网环境下优先切换清晰度，减少缓冲等待，提升日韩影视在线观看的连续性。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-03">11 月 3 日</time>
+          <h4>收藏与观看记录改版</h4>
+          <p>收藏列表支持按地区分组，观看记录可按最近播放排序，连载剧集的续播位置更直观。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Tips -->
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Editor's Picks</span>
+        <h2>日韩影视题材解析与选片思路</h2>
+        <p>不同题材的观看节奏差异明显，了解题材特征有助于更快找到适合自己的作品。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1509824227185-9c5a01ceba0d?auto=format&fit=crop&w=600&q=70" alt="安静的咖啡书店一角，日韩生活流剧集在线观看解析配图">
+            <span class="tag">生活流</span>
+          </div>
+          <div class="card-body">
+            <h3>生活流作品怎么选</h3>
+            <p>生活流日剧重在细节与情绪累积，通常集数不多、冲突平缓。适合下班后分段观看，每一集都能独立获得放松感，而不必被强情节牵着走。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=600&q=70" alt="夜空与星轨，日韩悬疑犯罪题材在线观看解析配图">
+            <span class="tag">悬疑</span>
+          </div>
+          <div class="card-body">
+            <h3>悬疑剧的观看节奏</h3>
+            <p>悬疑类韩剧往往以每两集一个小高潮推进主线，建议连续观看两集再判断是否继续。留意片头与片尾的伏笔镜头，常藏着后续反转的线索。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=600&q=70" alt="演唱会现场灯光人群，日韩综艺与音乐节目在线观看解析配图">
+            <span class="tag">综艺</span>
+          </div>
+          <div class="card-body">
+            <h3>综艺节目的挑选方法</h3>
+            <p>综艺先看阵容与主题，再看单集时长。旅行观察类适合碎片时间，音乐与舞台类适合大屏观看，配合字幕能更好地理解语言梗与文化背景。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于日韩一级网站在线观看的常见问题</h2>
+        <p>点击问题即可展开答案，涵盖分类、收藏、播放与更新四类高频疑问。</p>
+      </div>
+
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-q" aria-expanded="true">片库的分类依据是什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>片库按地区分为日剧、韩剧、日韩电影、综艺与动画五大类，再按题材细分。每个作品卡片会标注年份、集数或时长与题材标签，便于在日韩一级网站在线观看时快速判断是否符合口味。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">收藏和喜欢有什么区别？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>喜欢表示对该作品的评价倾向，计数会即时变化；收藏用于标记稍后观看的作品，两者互不覆盖。你可以同时对同一部作品进行喜欢与收藏操作，状态在当前浏览过程中会被保留。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">连载剧集多久更新一次？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>连载作品通常按周更新，具体节奏会标注在更新资讯板块。片库会在新集上线后进行整理与校验，确保集数、年份和题材信息准确，让日韩影视资源在线观看更省心。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何提高搜索命中率？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>搜索框支持剧名、地区、题材与主演等关键词。输入时页面会给出匹配提示，确认提示中的条目后即可定位到对应卡片。若结果较多，可再结合上方的标签筛选进一步缩小范围。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">移动端观看需要注意什么？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议使用横屏以获得更合适的画面比例，并保持网络稳定。页面采用响应式布局，导航会折叠为菜单按钮，搜索框会自动换行，保证在小屏幕上仍能顺利完成筛选与查找。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section>
+    <div class="wrap">
+      <div class="cta">
+        <h2>开始你的日韩影视在线观看之旅</h2>
+        <p>把喜欢和收藏当作你的个人片单，配合分类筛选与更新资讯，随时找到下一部想看的日韩剧集或电影。现在回到片库，挑一部开始今晚的观看计划。</p>
+        <a class="btn btn-ghost" href="#library">返回片库挑选</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>日韩一级网站在线观看</h4>
+        <p>专注日韩剧集、电影与综艺的在线观看信息整理，提供清晰的分类、及时的更新与实用的观看指南，让日韩影视资源在线观看更简单。</p>
+      </div>
+      <div>
+        <h4>片库导航</h4>
+        <ul>
+          <li><a href="#library">全部片库</a></li>
+          <li><a href="#library">日剧专区</a></li>
+          <li><a href="#library">韩剧专区</a></li>
+          <li><a href="#library">日韩电影</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>使用帮助</h4>
+        <ul>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">更新资讯</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>内容专题</h4>
+        <ul>
+          <li><a href="#news">悬疑题材专题</a></li>
+          <li><a href="#guide">治愈生活流</a></li>
+          <li><a href="#news">剧场版专区</a></li>
+          <li><a href="#faq">移动端观看</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 日韩一级网站在线观看 · 页面内容仅作影视信息整理与观看指引</span>
+      <span>内容更新时间：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日韩一级网站在线观看",
+  "url":"https://example.com/",
+  "description":"日韩一级网站在线观看，聚合日韩剧集、电影与综艺高清在线播放资源，提供片库分类、更新资讯与观看指南。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/search?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // Mobile nav toggle
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast helper
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  // Filter chips
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      var f = chip.dataset.filter;
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.dataset.cat === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      showToast('已筛选：' + chip.textContent + '，共 ' + visible + ' 部');
+    });
+  });
+
+  // Like / Save
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var n = parseInt(num.textContent, 10);
+      if(btn.classList.toggle('liked')){
+        num.textContent = n + 1;
+        showToast('已标记喜欢');
+      } else {
+        num.textContent = n - 1;
+      }
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      if(btn.classList.toggle('saved')){
+        btn.textContent = '★ 已收藏';
+        showToast('已加入收藏');
+      } else {
+        btn.textContent = '☆ 收藏';
+      }
+    });
+  });
+
+  // Search filter
+  var search = document.getElementById('search');
+  var hint = document.getElementById('searchHint');
+  function runSearch(){
+    var q = search.value.trim().toLowerCase();
+    if(!q){
+      hint.classList.remove('show');
+      cards.forEach(function(card){ card.style.display=''; });
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase() + ' ' + (card.dataset.cat||'');
+      var match = text.indexOf(q) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    hint.textContent = visible ? '找到 ' + visible + ' 部相关作品，已为你过滤显示。' : '未找到匹配作品，试试其他关键词。';
+    hint.classList.add('show');
+  }
+  search.addEventListener('input', runSearch);
+  search.addEventListener('blur', function(){
+    setTimeout(function(){ hint.classList.remove('show'); }, 220);
+  });
+  search.addEventListener('focus', function(){
+    if(search.value.trim()) runSearch();
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var isOpen = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Active nav highlight
+  var sections = ['top','library','guide','news','faq'];
+  var navLinks = document.querySelectorAll('.nav a');
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var current = 'top';
+    sections.forEach(function(id){
+      var el = document.getElementById(id);
+      if(el && el.offsetTop <= pos) current = id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+})();
+</script>
+</body>
+</html>
