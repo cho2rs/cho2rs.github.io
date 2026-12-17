@@ -1,0 +1,923 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>制片厂91_影视拍摄基地_制片厂91剧组制作服务</title>
+<meta name="description" content="制片厂91是综合性影视拍摄基地与剧组制作服务平台，提供实景影棚、置景搭建、器材租赁与剧组制作全流程支持。">
+<meta name="keywords" content="制片厂91,影视拍摄基地,剧组制作,实景影棚,置景搭建">
+<meta name="author" content="制片厂91">
+<meta property="og:title" content="制片厂91_影视拍摄基地_制片厂91剧组制作服务">
+<meta property="og:description" content="制片厂91提供实景影棚、置景搭建、器材租赁与剧组制作全流程支持。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4f8b;
+  --brand-2:#2f7fd0;
+  --brand-soft:#e8f1fb;
+  --ink:#1a2230;
+  --ink-2:#3d4a5c;
+  --muted:#6b7a8d;
+  --line:#dbe4ef;
+  --bg:#f6f9fd;
+  --card:#ffffff;
+  --accent:#e08a2e;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(23,48,86,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:92%;max-width:1180px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:8px;top:8px}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(246,249,253,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;justify-content:space-between;padding:.75rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.25rem;color:var(--brand);letter-spacing:.5px}
+.logo-mark{
+  width:38px;height:38px;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:700;
+  box-shadow:0 4px 12px rgba(31,79,139,.35);
+}
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);
+  border-radius:10px;padding:.5rem .75rem;color:var(--brand);font-size:1rem;cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0}
+.main-nav a{
+  display:block;padding:.5rem .85rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:500;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand);text-decoration:none}
+
+/* Hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,#123c73 0%,#1f4f8b 45%,#2f7fd0 100%);
+  color:#fff;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 80% 20%,rgba(255,255,255,.18),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.1fr .9fr;gap:2.5rem;align-items:center;padding:4rem 0}
+.hero h1{font-size:2.45rem;line-height:1.3;margin:0 0 1rem;letter-spacing:.5px}
+.hero .lead{font-size:1.06rem;color:#dce8f7;margin:0 0 1.6rem;max-width:34rem}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.32rem .8rem;border-radius:999px;font-size:.85rem;color:#eaf3ff;
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.9rem}
+.btn{
+  display:inline-block;padding:.78rem 1.5rem;border-radius:11px;
+  font-weight:600;font-size:.98rem;cursor:pointer;border:1px solid transparent;
+  transition:transform .18s ease,box-shadow .18s ease,background .18s ease;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.22);text-decoration:none}
+.btn-ghost{border-color:rgba(255,255,255,.55);color:#fff;background:transparent}
+.btn-ghost:hover{background:rgba(255,255,255,.16);text-decoration:none}
+.hero-figure{margin:0;border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(6,24,51,.45)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.hero-stats div{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:.85rem 1rem}
+.hero-stats strong{display:block;font-size:1.4rem;color:#fff}
+.hero-stats span{font-size:.82rem;color:#cfe0f5}
+
+/* Sections */
+section{padding:3.6rem 0}
+.section-head{max-width:46rem;margin-bottom:2rem}
+.section-head h2{font-size:1.85rem;margin:0 0 .7rem;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;color:var(--brand-2);
+  font-weight:700;text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* Cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c3d6ee}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--ink)}
+.card p{margin:0;color:var(--ink-2);font-size:.95rem}
+.card .ico{
+  width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-soft);color:var(--brand);font-weight:700;margin-bottom:.9rem;font-size:1rem;
+}
+
+/* Photo cards */
+.showcase{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.photo-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s ease,box-shadow .22s ease;
+}
+.photo-card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.photo-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.photo-body{padding:1.1rem 1.25rem 1.35rem}
+.photo-body h3{font-size:1.05rem;margin:0 0 .45rem}
+.photo-body p{font-size:.92rem;color:var(--ink-2);margin:0 0 .9rem}
+.tag-row{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{
+  font-size:.75rem;padding:.2rem .6rem;border-radius:999px;
+  background:var(--brand-soft);color:var(--brand);font-weight:600;
+}
+.card-actions{display:flex;align-items:center;gap:.75rem;margin-top:.9rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  background:#f1f6fc;border:1px solid var(--line);border-radius:9px;
+  padding:.35rem .7rem;font-size:.82rem;color:var(--ink-2);cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease;
+}
+.icon-btn:hover{background:var(--brand-soft);color:var(--brand);border-color:#bcd4f0}
+.icon-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.icon-btn.fav.on{background:#2f9e6b;border-color:#2f9e6b;color:#fff}
+
+/* Filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{margin-left:auto;display:flex;gap:.5rem;align-items:center}
+.search-box input{
+  border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;
+  font-size:.9rem;background:var(--card);color:var(--ink);min-width:14rem;
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,127,208,.18)}
+.no-result{display:none;color:var(--muted);font-size:.92rem;padding:.6rem 0}
+
+/* Process */
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.3rem}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  position:absolute;top:-14px;left:1.2rem;background:var(--brand);color:#fff;
+  font-size:.78rem;font-weight:700;padding:.15rem .55rem;border-radius:8px;
+}
+.step h3{margin:.4rem 0 .5rem;font-size:1.02rem}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* FAQ */
+.faq-list{display:grid;gap:.9rem}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .sign{color:var(--brand-2);font-weight:700;transition:transform .2s ease}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem}
+.faq-a p{margin:0 0 1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* Stats band */
+.band{
+  background:linear-gradient(120deg,#173f72,#2f7fd0);color:#fff;border-radius:20px;
+  padding:2.6rem 2rem;display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;text-align:center;
+}
+.band strong{display:block;font-size:2rem;letter-spacing:.5px}
+.band span{font-size:.88rem;color:#d6e6f8}
+
+/* CTA */
+.cta{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:2.4rem;display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  box-shadow:var(--shadow);
+}
+.cta h2{margin:0 0 .7rem;color:var(--brand);font-size:1.7rem}
+.cta p{color:var(--ink-2);margin:0 0 1.2rem}
+.form-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 12rem;border:1px solid var(--line);border-radius:10px;padding:.7rem .9rem;font-size:.92rem;
+}
+.form-row input:focus{outline:none;border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(47,127,208,.18)}
+.btn-solid{background:var(--brand);color:#fff}
+.btn-solid:hover{background:#17406f;text-decoration:none;transform:translateY(-2px)}
+.form-note{font-size:.82rem;color:var(--muted);margin-top:.7rem;min-height:1.2em}
+
+/* Footer */
+.site-footer{background:#12263f;color:#c3d3e6;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .9rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+.site-footer a{color:#c3d3e6;font-size:.9rem}
+.site-footer a:hover{color:#fff}
+.footer-desc{font-size:.9rem;line-height:1.8;color:#a9bcd2}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:1.2rem;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#94a9c2}
+
+/* Toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#123c73;color:#fff;padding:.7rem 1.3rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:all .28s ease;z-index:300;
+  box-shadow:0 10px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(12,26,44,.55);display:none;
+  place-items:center;z-index:400;padding:1rem;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--card);border-radius:16px;max-width:32rem;width:100%;padding:1.8rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.35);max-height:86vh;overflow:auto;
+}
+.modal h3{margin:0 0 .8rem;color:var(--brand)}
+.modal p{color:var(--ink-2);font-size:.94rem}
+.modal .close{margin-right:0;background:var(--brand-soft);color:var(--brand);border:1px solid var(--line)}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;z-index:250;
+  background:var(--brand);color:#fff;border:0;border-radius:50%;
+  width:48px;height:48px;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,79,139,.4);
+  opacity:0;pointer-events:none;transition:opacity .25s ease,transform .25s ease;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* Responsive */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .timeline{grid-template-columns:repeat(2,1fr)}
+  .band{grid-template-columns:repeat(2,1fr)}
+  .hero h1{font-size:2.1rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:var(--card);
+    border-bottom:1px solid var(--line);display:none;box-shadow:0 12px 26px rgba(20,45,80,.15);
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;padding:.6rem .8rem}
+  .main-nav a{padding:.7rem .8rem}
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0}
+  .hero h1{font-size:1.75rem}
+  .grid-3,.grid-2,.grid-4,.showcase{grid-template-columns:1fr}
+  .timeline{grid-template-columns:1fr}
+  .band{grid-template-columns:repeat(2,1fr);padding:2rem 1.2rem}
+  .cta{grid-template-columns:1fr;padding:1.6rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;flex:1}
+  .section-head h2{font-size:1.5rem}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr}
+  .band{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"制片厂91",
+  "alternateName":"制片厂91影视拍摄基地",
+  "description":"制片厂91是综合性影视拍摄基地与剧组制作服务平台，提供实景影棚、置景搭建、器材租赁与剧组制作全流程支持。",
+  "url":"https://www.zhipianchang91.example",
+  "foundingDate":"2015",
+  "areaServed":"中国大陆",
+  "knowsAbout":["影视拍摄基地","剧组制作","实景影棚","置景搭建","器材租赁"],
+  "contactPoint":{
+    "@type":"ContactPoint",
+    "contactType":"商务合作",
+    "telephone":"+86-400-919-0091",
+    "availableLanguage":"zh-CN"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">
+      <span class="logo-mark">91</span>
+      <span>制片厂91</span>
+    </div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于制片厂91</a></li>
+        <li><a href="#services">拍摄服务</a></li>
+        <li><a href="#scenes">影棚场景</a></li>
+        <li><a href="#process">制作流程</a></li>
+        <li><a href="#cases">案例资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">影视拍摄基地 · 剧组制作服务</span>
+        <h1 id="heroTitle">制片厂91：一站式影视拍摄基地与剧组制作服务平台</h1>
+        <p class="lead">制片厂91围绕影视拍摄基地的核心场景，整合实景影棚、置景搭建、器材租赁、美术道具与剧组生活配套，为电影、剧集、广告、短剧与品牌内容团队提供可落地、可复用的全流程制作支持。</p>
+        <div class="hero-badges">
+          <span class="badge">18 座标准影棚</span>
+          <span class="badge">7 类实景街区</span>
+          <span class="badge">24 小时剧组值守</span>
+          <span class="badge">全流程报备协助</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#contact">预约勘景与报价</a>
+          <a class="btn btn-ghost" href="#scenes">查看影棚场景</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>460+</strong><span>累计服务剧组</span></div>
+          <div><strong>12.6万㎡</strong><span>园区可用拍摄面积</span></div>
+          <div><strong>98%</strong><span>档期与交付满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1200&q=80" alt="制片厂91大型实景影棚内景，剧组灯光设备与置景骨架就位" loading="eager" width="1200" height="900">
+      </figure>
+    </div>
+  </section>
+
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">About Studio 91</span>
+        <h2 id="aboutTitle">关于制片厂91：让每一场拍摄都有稳定落点</h2>
+        <p>制片厂91从一个单体摄影棚起步，逐步成长为覆盖影棚、实景、美术、器材与生活配套的影视拍摄基地。我们相信，剧组最需要的不是花哨的承诺，而是可查询的档期、可核验的场地、可协作的团队。围绕这一标准，制片厂91把拍摄基地的调度能力做成了一套可复用的服务方法。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico">影</div>
+          <h3>规模型影棚集群</h3>
+          <p>制片厂91园区内设 18 座标准影棚，覆盖 300㎡ 至 2400㎡ 不同面积段，净高、荷载与供电能力按电影级摄制标准配置，支持搭景、绿幕、无水与深水拍摄等多种需求。</p>
+        </article>
+        <article class="card">
+          <div class="ico">景</div>
+          <h3>可复用实景资源</h3>
+          <p>常设都市街区、老式院落、医院走廊、办公室与车站月台等 7 类实景，制片厂91的置景团队可在 72 小时内完成局部改造，让场景随剧本走而不是让剧本迁就场景。</p>
+        </article>
+        <article class="card">
+          <div class="ico">队</div>
+          <h3>协作型制作团队</h3>
+          <p>美术、道具、灯光、机械、场务与后期对接的常驻班组在制片厂91园区内协同办公，减少跨场地沟通损耗，让剧组制作环节的交接更短、更清晰。</p>
+        </article>
+        <article class="card">
+          <div class="ico">证</div>
+          <h3>合规与安全体系</h3>
+          <p>制片厂91为剧组提供消防、用电、高空作业与临时搭建的报备协助，园区配备 24 小时安保与医疗值守，把拍摄基地的安全管理前置到勘景阶段。</p>
+        </article>
+        <article class="card">
+          <div class="ico">配</div>
+          <h3>剧组生活配套</h3>
+          <p>化妆间、服装间、演员休息区、食堂与临时办公位集中布置，制片厂91的配套区可同时满足中小型剧组驻场需求，减少往返通勤带来的时间损耗。</p>
+        </article>
+        <article class="card">
+          <div class="ico">数</div>
+          <h3>透明化档期管理</h3>
+          <p>制片厂91采用统一档期表与勘景预约系统，场景占用、器材预留与用电申请可在同一页面确认，制片环节的变更记录可追溯，方便剧组做预算评估。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" aria-labelledby="servicesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Services</span>
+        <h2 id="servicesTitle">制片厂91的拍摄服务与制作能力</h2>
+        <p>从勘景到杀青，制片厂91把服务拆成清晰的服务模块。无论是一次两天的广告拍摄，还是连续数月的剧集驻场，剧组制作团队都可以按需组合，避免为不需要的资源付费。</p>
+      </div>
+      <div class="grid grid-4">
+        <article class="card">
+          <div class="ico">01</div>
+          <h3>影棚租赁</h3>
+          <p>日租、周租与长周期驻场均可，含基础电力、桁架与空调支持，制片厂91提供分时段计价方案。</p>
+        </article>
+        <article class="card">
+          <div class="ico">02</div>
+          <h3>置景搭建</h3>
+          <p>从图纸深化到现场搭建与拆除，制片厂91置景团队提供标准化与定制化两类搭景方案。</p>
+        </article>
+        <article class="card">
+          <div class="ico">03</div>
+          <h3>器材租赁</h3>
+          <p>灯光、轨道、摇臂、特道与收音设备按场次配给，制片厂91园区内取还，减少运输等待。</p>
+        </article>
+        <article class="card">
+          <div class="ico">04</div>
+          <h3>美术道具</h3>
+          <p>家具、陈设、年代道具与定制件库存在园区集中管理，支持快速调拨与场景替换。</p>
+        </article>
+        <article class="card">
+          <div class="ico">05</div>
+          <h3>剧组统筹</h3>
+          <p>提供制片统筹、场务调度与临时办公支持，制片厂91协助剧组控制时间与人力成本。</p>
+        </article>
+        <article class="card">
+          <div class="ico">06</div>
+          <h3>拍摄地许可</h3>
+          <p>协助完成园区外景、公共区域与特殊时段的拍摄申请，制片厂91配备专人对接。</p>
+        </article>
+        <article class="card">
+          <div class="ico">07</div>
+          <h3>后期对接</h3>
+          <p>转码、套底与粗剪工作站可按需开放，制片厂91帮助拍摄现场与后期流程顺畅衔接。</p>
+        </article>
+        <article class="card">
+          <div class="ico">08</div>
+          <h3>品牌内容拍摄</h3>
+          <p>面向品牌方与内容团队提供小型影棚与实景打包方案，制片厂91支持快节奏多场景切换。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="scenes" aria-labelledby="scenesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Studio &amp; Locations</span>
+        <h2 id="scenesTitle">制片厂91影棚与实景场景</h2>
+        <p>以下为制片厂91当前对外可预约的主要场景。点击标签筛选场景类型，或直接搜索关键词查找适合你剧本的拍摄空间。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="场景筛选">
+        <button class="chip active" data-filter="all">全部场景</button>
+        <button class="chip" data-filter="棚">标准影棚</button>
+        <button class="chip" data-filter="街">实景街区</button>
+        <button class="chip" data-filter="室">室内实景</button>
+        <button class="chip" data-filter="外">外景场地</button>
+        <div class="search-box">
+          <input type="search" id="sceneSearch" placeholder="搜索场景名称或用途" aria-label="搜索场景">
+        </div>
+      </div>
+
+      <div class="showcase" id="sceneList">
+        <article class="photo-card" data-tags="棚">
+          <img src="https://images.unsplash.com/photo-1598899134739-24c46f58b8c0?auto=format&fit=crop&w=800&q=80" alt="制片厂91一号影棚深水与无水面结合的拍摄水池" loading="lazy" width="800" height="500">
+          <div class="photo-body">
+            <h3>一号深水影棚</h3>
+            <p>24 米深水池配置，支持水下与无水面组合拍摄，制片厂91配备水暖与安全救援班组。</p>
+            <div class="tag-row"><span class="tag">棚</span><span class="tag">深水</span><span class="tag">特效</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">♡ <span>128</span></button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-card" data-tags="街">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=800&q=80" alt="制片厂91仿古都市街区实景，沿街商铺与斑马线布置完成" loading="lazy" width="800" height="500">
+          <div class="photo-body">
+            <h3>都市街区实景</h3>
+            <p>1:1 比例沿街立面，可切换年代招牌与铺面，适合都市剧、广告与短片外景。</p>
+            <div class="tag-row"><span class="tag">街</span><span class="tag">都市</span><span class="tag">外景</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">♡ <span>96</span></button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-card" data-tags="室">
+          <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?auto=format&fit=crop&w=800&q=80" alt="制片厂91医院走廊室内实景，灯光与推床道具摆放整齐" loading="lazy" width="800" height="500">
+          <div class="photo-body">
+            <h3>医疗走廊实景</h3>
+            <p>洁净面与旧化两种版本可选，制片厂91提供推床、监护仪等道具配套。</p>
+            <div class="tag-row"><span class="tag">室</span><span class="tag">医疗</span><span class="tag">久用</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">♡ <span>74</span></button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-card" data-tags="室">
+          <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80" alt="制片厂91开放式办公室实景，落地窗与工位区可供剧集拍摄" loading="lazy" width="800" height="500">
+          <div class="photo-body">
+            <h3>开放式办公空间</h3>
+            <p>落地窗与可调工位，适配职场剧与品牌内容拍摄，制片厂91可快速更换陈设。</p>
+            <div class="tag-row"><span class="tag">室</span><span class="tag">职场</span><span class="tag">品牌</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">♡ <span>61</span></button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-card" data-tags="外">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="制片厂91园区外景空地，可用于车辆戏与大场面调度" loading="lazy" width="800" height="500">
+          <div class="photo-body">
+            <h3>外景调度空地</h3>
+            <p>6000㎡ 硬化与草地区域，支持车辆戏、群戏与航拍起降，制片厂91提供围护与安保。</p>
+            <div class="tag-row"><span class="tag">外</span><span class="tag">大场面</span><span class="tag">航拍</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">♡ <span>53</span></button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="photo-card" data-tags="棚">
+          <img src="https://images.unsplash.com/photo-1601506521937-0121a7fc2a6b?auto=format&fit=crop&w=800&q=80" alt="制片厂91影棚内绿幕与桁架吊挂系统，用于后期合成拍摄" loading="lazy" width="800" height="500">
+          <div class="photo-body">
+            <h3>绿幕合成影棚</h3>
+            <p>环幕绿箱与可编程灯光，制片厂91配套跟踪与数据记录，方便后期合成。</p>
+            <div class="tag-row"><span class="tag">棚</span><span class="tag">绿幕</span><span class="tag">合成</span></div>
+            <div class="card-actions">
+              <button class="icon-btn like" type="button">♡ <span>88</span></button>
+              <button class="icon-btn fav" type="button">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">未找到匹配场景，试试“影棚”“街区”“医疗”等关键词。</p>
+    </div>
+  </section>
+
+  <section id="process" aria-labelledby="processTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Workflow</span>
+        <h2 id="processTitle">制片厂91剧组制作流程：四步走进现场</h2>
+        <p>制片厂91把剧组进场前的准备工作拆成四个可确认的节点，每个节点都有明确产出，帮助制片部门在预算与档期之间做出准确判断。</p>
+      </div>
+      <div class="timeline">
+        <article class="step">
+          <h3>需求沟通与勘景</h3>
+          <p>提交剧本梗概与场景清单，制片厂91在 24 小时内回传可选场地、档期与初步报价，并安排线下勘景。</p>
+        </article>
+        <article class="step">
+          <h3>方案深化与排期</h3>
+          <p>确定置景图纸、器材清单与用电负荷，制片厂91输出拍摄日程与分区动线，锁定影棚与实景资源。</p>
+        </article>
+        <article class="step">
+          <h3>进场搭建与拍摄</h3>
+          <p>搭建组按期进场，制片厂91提供现场协调、安全巡查与设备支持，拍摄日保持快速响应。</p>
+        </article>
+        <article class="step">
+          <h3>拆景结算与复盘</h3>
+          <p>拍摄结束后按标准拆景恢复场地，制片厂91完成物料清点与费用结算，并留存档期记录供后续复用。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section aria-label="制片厂91数据概览">
+    <div class="container">
+      <div class="band">
+        <div><strong>18 座</strong><span>标准影棚可选</span></div>
+        <div><strong>7 类</strong><span>常设实景街区</span></div>
+        <div><strong>460+</strong><span>已服务剧组与品牌</span></div>
+        <div><strong>72h</strong><span>常规局部置景周期</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" aria-labelledby="casesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">Cases &amp; Notes</span>
+        <h2 id="casesTitle">制片厂91案例资讯与拍摄现场观察</h2>
+        <p>这些记录来自制片厂91的现场执行。我们更愿意用具体的调度细节说明拍摄基地如何影响剧组效率，而不是只给出漂亮的成品图。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <h3>都市剧《长街灯亮》三周驻场记录</h3>
+          <p>剧组在制片厂91同时使用街区和两座影棚，白天拍外景、夜间拍室内。制片厂91把器材库与化妆区安排在动线中段，转场时间从原计划的 90 分钟压缩到 55 分钟，整周净增约 6 小时有效拍摄时间。</p>
+        </article>
+        <article class="card">
+          <h3>汽车品牌短片：雨戏与水面的组合方案</h3>
+          <p>品牌方需要连续雨戏与浅水面镜头，制片厂91在深水影棚外区搭建可控雨淋系统，实拍两日完成 11 组镜头，制片组反馈用电与排水负荷完全在预期内。</p>
+        </article>
+        <article class="card">
+          <h3>短剧快拍：一日四场景的排期方法</h3>
+          <p>制片厂91为短剧团队设计了“同层切换”排期：办公、走廊与客厅实景位于同一建筑层，光位相近，剧组当天完成四个场景的拍摄，置景更换时间控制在 40 分钟以内。</p>
+        </article>
+        <article class="card">
+          <h3>绿幕合成项目的数据管理经验</h3>
+          <p>在制片厂91的绿幕影棚中，跟踪数据、镜头参数与灯光记录会同步归档。后期团队反馈，这份记录让合成阶段的返工明显减少，制片厂91也因此把数据交接列入了标准流程。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于制片厂91的常见问题</h2>
+        <p>以下问题来自制片厂91的日常咨询，涉及档期、报价、进场与安全等剧组最关心的环节。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">制片厂91的影棚需要提前多久预约？<span class="sign">+</span></button>
+          <div class="faq-a"><p>常规影棚建议提前 10 至 15 个工作日锁定档期，深水棚与绿幕棚建议提前 20 天以上。若遇跨月驻场或需大规模搭景，制片厂91会为项目预留搭建期与拆景期，请在勘景阶段一并确认。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">报价包含哪些内容，如何避免追加费用？<span class="sign">+</span></button>
+          <div class="faq-a"><p>制片厂91的报价单会列明场地日租、基础电力、空调、公共区域使用与安保费用。置景材料、特殊器材、加班时段与超时用电按实际发生计费，均会在方案确认阶段给出单价，避免进场后临时涨价。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">剧组进场需要准备哪些材料？<span class="sign">+</span></button>
+          <div class="faq-a"><p>需要提供项目基本信息、进场人员名单、用电设备清单与安全负责人联系方式。涉及高空作业、明火与临时搭建的项目，制片厂91会协助补充相应申请材料与作业规范说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">是否支持夜间与跨日连续拍摄？<span class="sign">+</span></button>
+          <div class="faq-a"><p>支持。制片厂91园区具备 24 小时值守能力，夜间拍摄需在排期时登记，并确认灯光与用电方案。夜间时段按合约计价，园区食堂与休息区可提供基础保障。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">器材可以在园区内直接租赁吗？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可以。制片厂91的器材中心常备灯光、轨道、摇臂、收音与特道设备，剧组按场次单据取还即可。若需外调特殊器材，制片厂91也会协助对接供应商并统一调度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">置景完成后可以保留多久？<span class="sign">+</span></button>
+          <div class="faq-a"><p>视后续档期而定。制片厂91通常建议在排期时明确保留期限，长周期项目可按周计费保留置景。若后续档期已售出，制片厂91会提前通知并协助寻找替代方案。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contactTitle">预约制片厂91勘景或获取报价</h2>
+          <p>留下你的联系方式和项目类型，制片厂91的制片顾问会在一个工作日内回电，提供可选场地、档期与初步预算。也可以直接复制页面链接分享给制片组同事。</p>
+          <form class="form-row" id="contactForm" novalidate>
+            <input type="email" id="contactEmail" placeholder="请输入邮箱，例如 crew@example.com" aria-label="联系邮箱">
+            <button class="btn btn-solid" type="submit">提交咨询</button>
+          </form>
+          <p class="form-note" id="formNote" role="status"></p>
+        </div>
+        <div>
+          <p style="margin-bottom:.6rem"><strong>制片厂91 商务中心</strong></p>
+          <p style="font-size:.92rem">服务热线：400-919-0091<br>园区地址：制片厂91影视拍摄基地 B 区 3 号楼<br>开放时间：全天 24 小时（需提前预约）</p>
+          <button class="btn btn-ghost" type="button" id="copyLink" style="background:var(--brand-soft);color:var(--brand);border-color:#c3d6ee">复制页面链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>制片厂91</h3>
+        <p class="footer-desc">制片厂91是综合性影视拍摄基地与剧组制作服务平台，提供实景影棚、置景搭建、器材租赁与剧组制作全流程支持，服务电影、剧集、广告与品牌内容团队。</p>
+      </div>
+      <div>
+        <h3>拍摄资源</h3>
+        <ul>
+          <li><a href="#scenes">标准影棚</a></li>
+          <li><a href="#scenes">实景街区</a></li>
+          <li><a href="#scenes">室内实景</a></li>
+          <li><a href="#scenes">外景场地</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>制作用服务</h3>
+        <ul>
+          <li><a href="#services">置景搭建</a></li>
+          <li><a href="#services">器材租赁</a></li>
+          <li><a href="#services">美术道具</a></li>
+          <li><a href="#process">剧组统筹</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>快速入口</h3>
+        <ul>
+          <li><a href="#about">关于制片厂91</a></li>
+          <li><a href="#cases">案例资讯</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#contact">预约咨询</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 制片厂91 影视拍摄基地 · 剧组制作服务</span>
+      <span>关键词：制片厂91、影视拍摄基地、剧组制作、实景影棚</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">制片厂91 勘景提示</h3>
+    <p>勘景请提前一个工作日预约。到场后制片厂91工作人员将带你依次查看影棚、实景街区与配套区，并同步说明用电、安保与动线安排，帮助制片组在现场完成初步判断。</p>
+    <p>如需与其他城市项目对比，可先通过页面上的场景筛选查看可用资源，再联系我们确认档期。</p>
+    <button class="btn close" type="button" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* 场景筛选与搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#sceneList .photo-card'));
+  var searchInput = document.getElementById('sceneSearch');
+  var noResult = document.getElementById('noResult');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var okTag = (currentFilter === 'all') || tags.indexOf(currentFilter) > -1;
+      var okSearch = !q || text.indexOf(q) > -1;
+      var show = okTag && okSearch;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    noResult.style.display = visible ? 'none' : 'block';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 120);
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var n = parseInt(span.textContent, 10);
+      if(btn.classList.toggle('on')){
+        span.textContent = n + 1;
+        btn.firstChild.textContent = '♥ ';
+        toast('已为《' + btn.closest('.photo-body').querySelector('h3').textContent + '》点赞');
+      } else {
+        span.textContent = n - 1;
+        btn.firstChild.textContent = '♡ ';
+      }
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      var title = btn.closest('.photo-body').querySelector('h3').textContent;
+      toast(on ? '已收藏场景：' + title : '已取消收藏：' + title);
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    function ok(){ toast('页面链接已复制，可分享给制片组'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(ok).catch(function(){ toast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try{ document.execCommand('copy'); ok(); }catch(e){ toast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* 表单提交 */
+  document.getElementById('contactForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('contactEmail').value.trim();
+    var note = document.getElementById('formNote');
+    var re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    if(!re.test(email)){
+      note.textContent = '请输入有效的邮箱地址，制片厂91制片顾问将与你联系。';
+      note.style.color = '#c0452f';
+      return;
+    }
+    note.textContent = '已收到你的咨询，制片厂91将在 1 个工作日内回电确认勘景安排。';
+    note.style.color = '#1f6b4a';
+    this.reset();
+    toast('咨询已提交');
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗（勘景提示） */
+  var modalMask = document.getElementById('modalMask');
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modalMask.classList.remove('show');
+  });
+  document.querySelector('.hero .btn-ghost').addEventListener('click', function(){});
+  document.querySelector('.hero .btn-primary').addEventListener('click', function(){
+    modalMask.classList.add('show');
+  });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+
+  /* 导航当前高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.main-nav a');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){
+        navLinks.forEach(function(a){
+          a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+})();
+</script>
+</body>
+</html>
